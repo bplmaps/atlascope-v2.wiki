@@ -1,8 +1,14 @@
-# Metadata schema for Atlascope v2
+# Metadata Schema for Atlascope v2
 
-> An Atlascope **Instance** represents the configuration necessary for a single Atlascope installation to initialize itself. The instance metadata is located in the required file `/src/config/instance.json`
+An Atlascope **instance** represents the configuration necessary for a single Atlascope installation to initialize itself. The instance metadata is located in the required file `/src/config/instance.json`.
 
-## `instance.json` metadata file
+## Parameters for `instance.json` file
+
+| Field name | Type   | Required | Description | Example value                                                                                                                       |
+| :--------- | ------ | -------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `name`     | String | Yes      | Name of     | "Boston"                                                                                                                            |
+| `tagline`  | String | Yes      |             | "is a tool for exploring historic urban atlases in metropolitan Boston and telling stories about how places have changed over time" |
+|            |        |          |             |                                                                                                                                     |
 
 `name` **required:** e.g. "Boston", "Portland", "Massachusetts"
 
