@@ -19,7 +19,7 @@ An example `instance.json` file can be found here: <https://github.com/bplmaps/a
 | `geographicCoverage`                                                                      | String       | Common language description of area covered                                                 |
 | `institutionalShortName`                                                                  | String       | Maintaining institution name                                                                |
 | `institutionalCredit`                                                                     | String       | Common language institutional credit                                                        |
-| [`defaultStartLocation`](#defaultstartlocation-object)                                    | Object       | Object that configures starting location                                                    |
+| [`defaultStartLocation`](#defaultstartlocation)                                           | Object       | Object that configures starting location                                                    |
 | [`historicLayersFootprintsFile`](#required-properties-of-historic-layers-footprints-file) | String (URL) | Fully-qualified URL to a GeoJSON file with the extents of each historic layer               |
 | [`referenceLayers`](#referencelayers)                                                     | Array        | Array defining base layers for initialization                                               |
 | `baseURL`                                                                                 | String (URL) | Base URL of the deployed instance                                                           |
@@ -43,19 +43,19 @@ An example array for the `referenceLayers` value can be found here: <https://git
 
 The key `historicLayersFootprintsFile` **must** have a value of a GeoJSON file endpoint consisting of `Polygon` or `MultiPolygon` objects, each of which should be the outer extent of a single atlas layer’s coverage. Each object should have the following `properties`
 
-| Key                  | Type              | Required | Description                                                                                    |
-| :------------------- | :---------------- | :------- | :--------------------------------------------------------------------------------------------- |
-| `identifier`         | String            | Yes      | A unique, opaque identifier for the layer                                                      |
-| `publisherShort`     | String            | No       | A truncated version of the publisher                                                           |
-| `year`               | Integer           | Yes      | Year which is primarily depicted by atlas layer                                                |
-| `bibliographicEntry` | String (Markdown) | No       | Full bibliographic entry in the preferred format, in Markdown                                  |
-| [`source`](#source)  | Object            | Yes      | Link to the map source as an object with keys `type` and `url`                                 |
-| `catalogPermalink`   | String (URL)      | No       | Permalink to the catalog record                                                                |
-| `heldBy`             | Array             | No       | Array of text names of institution/s holding the map                                           |
-| `plateGeometryFile`  | String (URL)      | No       | Link to a file containing information about  geometry and name for each plate within the atlas |
-| `fallbackTitle`      | String            | No       | Optional fallback title if not using `year` as the listing in the drop-down menu               |
-| `fallbackSubtitle`   | String            | No       | Optional fallback subtitle if not using `publisherShort` as the subtitle in the drop-down menu |
-| `sponsors`           | Array             | No       | Array of sponsors for the map, stored as object with keys `name` and `url`                     |
+| Key                               | Type              | Required | Description                                                                                    |
+| :-------------------------------- | :---------------- | :------- | :--------------------------------------------------------------------------------------------- |
+| `identifier`                      | String            | Yes      | A unique, opaque identifier for the layer                                                      |
+| `publisherShort`                  | String            | No       | A truncated version of the publisher                                                           |
+| `year`                            | Integer           | Yes      | Year which is primarily depicted by atlas layer                                                |
+| `bibliographicEntry`              | String (Markdown) | No       | Full bibliographic entry in the preferred format, in Markdown                                  |
+| [`source`](#source-object-values) | Object            | Yes      | Link to the map source as an object with keys `type` and `url`                                 |
+| `catalogPermalink`                | String (URL)      | No       | Permalink to the catalog record                                                                |
+| `heldBy`                          | Array             | No       | Array of text names of institution/s holding the map                                           |
+| `plateGeometryFile`               | String (URL)      | No       | Link to a file containing information about  geometry and name for each plate within the atlas |
+| `fallbackTitle`                   | String            | No       | Optional fallback title if not using `year` as the listing in the drop-down menu               |
+| `fallbackSubtitle`                | String            | No       | Optional fallback subtitle if not using `publisherShort` as the subtitle in the drop-down menu |
+| `sponsors`                        | Array             | No       | Array of sponsors for the map, stored as object with keys `name` and `url`                     |
 
 
 This file should be saved as `{name}-volume-extents.geojson`; e.g., in Atlascope Boston, the historic layers footprints file is saved as `boston-volume-extents.geojson`.
