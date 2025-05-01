@@ -1,5 +1,3 @@
-# Metadata Schema for Atlascope v2
-
 An Atlascope **instance** represents the configuration necessary for a single Atlascope installation to initialize itself. The instance metadata is located in the required file `/src/config/instance.json`.
 
 The `instance.json` file depends on a **historic layers footprints file**, which points to spatial metadata used to load atlas layers.
