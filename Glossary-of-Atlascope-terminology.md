@@ -2,7 +2,7 @@ This page defines some jargon associated with using and maintaining Atlascope. S
 
 ### ARK identifiers
 
-In LMEC's original Atlascope instance, each layer is minted with an ARK ID. https://arks.org/ field as the stable identifier for a single atlas. We have derived these barcodes from the identifier physically attached to each atlas volume in the collections.
+LMEC mints a unique [ARK identifier](https://arks.org/) for each atlas layer that we publish in Atlascope. ARK IDs designate each atlas layer as a unique digital resource. In Atlascope, ARK IDs also serve as a stable, unique identifier that specifies each layer's [XYZ tile endpoint](#xyz-tiles).
 
 ### Bibliocommons
 
